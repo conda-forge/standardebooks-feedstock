@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: standardebooks
-  version: "4.1.1"
+  version: "4.1.2"
   python_min: "3.14.4"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/standardebooks-${{ version }}.tar.gz
-  sha256: 30a5db8224235645256d16653f3f3ce39c8d2890c7fdada43548e0c7eab233c8
+  sha256: 500723bb9ccc1539596f89130b63dca6b56d22b7aa9312ff614b54476f5039fe
 
 build:
   number: 0
